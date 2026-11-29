@@ -24,6 +24,7 @@ export default function App() {
         <Projects />
         <Skills />
         <Education />
+        
         <Research />
         <Certifications />
         <CodingProfiles />
