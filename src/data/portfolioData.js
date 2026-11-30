@@ -46,6 +46,7 @@ export const projects = [
     stack: ["Node.js", "Express.js", "MongoDB", "Redis", "Dual-Token JWT", "RBAC", "Google Gemini API"],
     description: "Enterprise workspace with 34+ RESTful APIs, RBAC, Redis query caching, and automated subtask decomposition via Google Gemini API.",
     live: "https://project-management-platform-jade-ten.vercel.app/login",
+     github: "https://github.com/krishna2720/Project-management-platform",
   },
   {
     id: 2, tier: "flagship", category: "Full-Stack",
@@ -53,13 +54,31 @@ export const projects = [
     stack: ["Node.js", "Express.js", "MongoDB", "Redis", "React", "Dynamic JSON Rules Engine"],
     description: "Real-time fleet monitoring engine featuring a dynamic JSON-based rule engine, real-time background worker threads, and Redis TTL key expiration.",
     live: "https://intelligent-alert-escalation-system.vercel.app/",
+     github: "https://github.com/krishna2720/intelligent-alert-escalation-system",
+
   },
   {
     id: 3, tier: "flagship", category: "AI/ML",
-    title: "NexusChat: Agentic AI Assistant & Retrieval System",
-    stack: ["Python", "Agentic AI", "RAG Architectures", "Pinecone", "Qdrant", "Embedding Models", "Tool Calling", "Function Execution", "Response Streaming", "JSON Schema"],
-    description: "Multi-turn agentic conversational AI framework in Python. Implements dynamic multi-step function/tool calling via JSON Schema, real-time response streaming, document embedding models, vector storage retrieval (Pinecone/Qdrant), and conversation state management.",
-    github: "https://github.com/krishna2720/NexusChat",
+    title: "NexusChat PDF Knowledge Engine",
+   stack: [
+  "React.js",
+  "FastAPI",
+  "Python",
+  "Retrieval-Augmented Generation (RAG)",
+  "Google Gemini API",
+  "Gemini Embeddings",
+  "Qdrant",
+  "Vector Search",
+  "Semantic Search",
+  "PyMuPDF",
+  "Tailwind CSS",
+  "REST APIs",
+  "Vercel",
+  "Render"
+],
+    description: "Built an AI-powered RAG PDF chatbot using React, FastAPI, Gemini Embeddings, and Qdrant. Enables semantic search, vector retrieval, and context-aware question answering from uploaded PDF documents.",
+    github: "https://github.com/krishna2720/NexusAi-Pdf-Chatbot",
+    live: "https://nexus-ai-pdf-chatbot.vercel.app/",
   },
   {
     id: 4, tier: "specialized", category: "AI/ML",
